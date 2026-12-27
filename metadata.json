@@ -1,0 +1,6 @@
+{
+  "name": "Personal 2D Cartoon Puppet Studio",
+  "description": "A private, local-first 2D cartoon puppet studio with PixiJS skeletal animation, PNG region slicing, draggable joint controls, live recording, and IndexedDB persistence.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
